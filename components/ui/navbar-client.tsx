@@ -17,6 +17,7 @@ import {
   SheetClose,
   SheetTitle,
 } from "@/components/ui/sheet";
+import Image from "next/image";
 
 interface NavbarClientProps {
   categories: {
@@ -86,7 +87,7 @@ export const NavbarClient = ({ categories }: NavbarClientProps) => {
             isScrolled ? "text-foreground" : "mix-blend-difference",
           )}
         >
-          Blogzenx
+          <Image src="/Blogzenx.png" alt="Blogzenx Logo" width={150} height={80} />
         </Link>
 
         {/* Navigation Links (Desktop) */}
