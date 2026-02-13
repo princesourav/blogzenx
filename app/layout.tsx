@@ -22,6 +22,10 @@ export const metadata: Metadata = {
   openGraph: {
     images: ["/bogzenx.png"],
   },
+  twitter: {
+    card: "summary_large_image",
+    images: ["/bogzenx.png"],
+  },
   icons: {
     icon: "/favicon.png",
     apple: "/favicon.png",
