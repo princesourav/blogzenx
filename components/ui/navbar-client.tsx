@@ -156,7 +156,7 @@ export const NavbarClient = ({ categories }: NavbarClientProps) => {
                   className="text-2xl tracking-tight"
                   onClick={() => setIsOpen(false)}
                 >
-                  Blogzenx
+                   <Image src="/Blogzenx.png" alt="Blogzenx Logo" width={150} height={80} />
                 </Link>
                 <SheetClose asChild>
                   <button className="text-sm uppercase tracking-wider">
