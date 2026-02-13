@@ -59,6 +59,16 @@ export async function Footer() {
 
           <div>
             <h4 className="font-bold mb-4">Connect</h4>
+            <ul className="space-y-2 text-sm">
+              <li>
+                <a
+                  href="mailto:7C9oW@example.com"
+                  className="text-muted-foreground hover:text-foreground transition-colors underline underline-offset-4"
+                >
+                  info@blogzenx.com
+                </a>
+              </li>
+            </ul>
           </div>
         </div>
 
@@ -67,7 +77,7 @@ export async function Footer() {
             <SocialLinks />
           </div>
           <hr/>
-          <p>© {new Date().getFullYear()} Blogzenx. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} <a href="/" className="hover:underline">Blogzenx</a>. All rights reserved.</p>
         </div>
       </div>
     </footer>
