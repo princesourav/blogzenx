@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/bogzenx.png"],
+    images: ["/twitter-card.png"],
   },
   icons: {
     icon: "/favicon.png",
