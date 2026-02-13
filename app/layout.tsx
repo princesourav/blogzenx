@@ -16,9 +16,12 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Trend Radar | Latest Online Trends & Viral Updates – BLOGZENX",
+  title: "BLOGZENX – Smart Ideas for Modern Readers",
   description: "Explore the latest online trends, viral news, and internet updates on BLOGZENX. Stay informed with fresh, simple, and easy-to-understand content.",
   keywords: "BLOGZENX, online trends blog, money tips blog, daily life blog, lifestyle tips, online earning ideas, side hustle ideas, business tips, trending topics online, viral updates, smart money moves, digital trends, modern lifestyle blog, practical ideas blog, internet trends, growth tips, online insights",
+  openGraph: {
+    images: ["/bogzenx.png"],
+  },
   icons: {
     icon: "/favicon.png",
     apple: "/favicon.png",
